@@ -1,0 +1,7 @@
+Host,Ping Status,Port,Port Status
+google.com,Reachable,80,Open
+google.com,Reachable,443,Open
+leetcode.com,Reachable,80,Open
+leetcode.com,Reachable,443,Open
+github.com,Reachable,80,Open
+github.com,Reachable,443,Open
