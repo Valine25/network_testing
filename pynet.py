@@ -10,7 +10,7 @@ results = []
 
 # Function to ping a host (check if reachable)
 def ping_host(host):
-    response = os.system(f"ping -n 1 {host} >nul 2>&1")
+    response = os.system(f"ping -n 1 {host}")
     return response == 0
 
 # Function to check if a port is open
@@ -42,4 +42,4 @@ with open("network_test_results.csv", "w", newline="") as file:
     writer.writerow(["Host", "Ping Status", "Port", "Port Status"])
     writer.writerows(results)
 
-print("✅ Network test completed. Results saved in network_test_results.csv")
+print(" Network test completed. Results saved in network_test_results.csv")
